@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Question Bookmarker",
+  "version": "1.0.0",
+  "description": "Bookmark DSA practice questions from coding challenge sites.",
+  "permissions": ["storage", "activeTab", "contextMenus"],
+  "background": {
+    "service_worker": "src/background.ts",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "DSA bookmarks"
+  }
+}
