@@ -3,6 +3,12 @@
   "name": "DSA Question Bookmarker",
   "version": "1.0.0",
   "description": "Bookmark DSA practice questions from coding challenge sites.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": ["storage", "activeTab", "contextMenus"],
   "background": {
     "service_worker": "src/background.ts",
@@ -10,6 +16,12 @@
   },
   "action": {
     "default_popup": "src/popup/index.html",
-    "default_title": "DSA bookmarks"
+    "default_title": "DSA bookmarks",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
   }
 }
